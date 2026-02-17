@@ -11,7 +11,7 @@ The VOLTTRON Home Assistant (HA) Driver currently supports write-access only for
 ## Goals and Non-Goals
 
 **Goals:**
-- Understand why write access is currently limited to `light` and `climate` (Spike #10)
+- Understand why write access is currently limited to `light` and `climate` ([Spike #10](https://github.com/Willliy/volttron/issues/10))
 - Implement write support for `switch` (on/off) and `cover` (open/close/position)
 - Provide example registry files for both domains
 - Update integration tests and driver documentation
@@ -25,7 +25,7 @@ The VOLTTRON Home Assistant (HA) Driver currently supports write-access only for
 
 ## Proposed Design
 
-The HA Driver routes write commands via a domain-based dispatch block (likely an `if/elif` chain or domain-keyed mapping). We will extend this block to recognize `switch` and `cover` entity IDs and forward the appropriate service calls to the HA REST API. The exact dispatch method will be confirmed after Spike #10.
+The HA Driver routes write commands via a domain-based dispatch block (likely an `if/elif` chain or domain-keyed mapping). We will extend this block to recognize `switch` and `cover` entity IDs and forward the appropriate service calls to the HA REST API. The exact dispatch method will be confirmed after [Spike #10](https://github.com/Willliy/volttron/issues/10).
 
 **Switch:** VOLTTRON point writes map to HA service calls as follows — `1`/`true` → `switch.turn_on`, `0`/`false` → `switch.turn_off`. The driver will POST to `/api/services/switch/turn_on` or `/api/services/switch/turn_off` with the entity ID as payload.
 
@@ -56,8 +56,8 @@ All changes are expected to be localized within the HA Driver agent class — no
 
 ## Open Questions
 
-1. What is the exact method/file where the write-dispatch logic lives? (Pending Spike #10)
+1. What is the exact method/file where the write-dispatch logic lives? (Pending [Spike #10](https://github.com/Willliy/volttron/issues/10))
 2. What value type should VOLTTRON use for switch writes — boolean, integer, or string? Should match existing `light` behavior.
 3. For covers, should writing `100` call `open_cover` or `set_cover_position(100)`?
-4. What mock setup or HA simulator is the team using for integration tests? (Tracked in issue #15)
-5. Should docs updates (issue #16) be done in parallel with implementation or after merge?
+4. What mock setup or HA simulator is the team using for integration tests? (Tracked in [issue #15](https://github.com/Willliy/volttron/issues/15))
+5. Should docs updates ([issue #16](https://github.com/Willliy/volttron/issues/16)) be done in parallel with implementation or after merge?
