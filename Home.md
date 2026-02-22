@@ -8,8 +8,7 @@
 
 ## 📘 Design Documents
 
-- [Write-Access Extension Design](Extending-Write-Access-Functionality)
-- [Sprint 1 Design Exploration](Design-Documents)
+- [Write-Access Extension Design](Extending-Write‐Access-Functionality-in-the-VOLTTRON-Home-Assistant-Driver)
 
 ---
 
