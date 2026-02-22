@@ -1,13 +1,18 @@
 flowchart LR
-    A[VOLTTRON Agents\n(User Applications)]
-    B[PlatformDriver Agent]
-    C[HomeAssistant Driver]
-    D[Config Store\n(Device + Registry Config)]
-    E[HA REST Client]
-    F[Home Assistant Instance\n(Entities + Services)]
+  subgraph V["VOLTTRON Platform"]
+    A["VOLTTRON Agents<br/>(User Applications)"]
+    B["PlatformDriver Agent"]
+    D["Config Store<br/>(Device + Registry Config)"]
+    C["HomeAssistant Driver"]
+    E["HA REST Client<br/>(auth / retries / HTTP)"]
+  end
 
-    A -->|RPC / PubSub| B
-    B -->|Uses config| D
-    B -->|Delegates read/write| C
-    C -->|HTTP REST Calls| E
-    E -->|POST / GET| F
+  subgraph H["Home Assistant"]
+    F["Home Assistant Instance<br/>(Entities + Services)"]
+  end
+
+  A -->|RPC / PubSub| B
+  B -->|Uses config| D
+  B -->|Delegates read/write| C
+  C -->|HTTP REST calls| E
+  E -->|POST / GET| F
