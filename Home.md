@@ -2,9 +2,7 @@
 
 ## 📐 Architecture
 
-- [Component Diagram](Architecture-Diagrams)
-- [Write Flow Diagrams](Architecture-Diagrams#write-flow)
-- [Design Alternatives](Architecture-Diagrams#design-options)
+- [Component Diagrams](Architecture-Diagrams)
 
 ---
 
