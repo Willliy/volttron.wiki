@@ -1,18 +1,1 @@
-flowchart LR
-  subgraph V["VOLTTRON Platform"]
-    A["VOLTTRON Agents<br/>(User Applications)"]
-    B["PlatformDriver Agent"]
-    D["Config Store<br/>(Device + Registry Config)"]
-    C["HomeAssistant Driver"]
-    E["HA REST Client<br/>(auth / retries / HTTP)"]
-  end
-
-  subgraph H["Home Assistant"]
-    F["Home Assistant Instance<br/>(Entities + Services)"]
-  end
-
-  A -->|RPC / PubSub| B
-  B -->|Uses config| D
-  B -->|Delegates read/write| C
-  C -->|HTTP REST calls| E
-  E -->|POST / GET| F
+[![](https://mermaid.ink/img/pako:eNplUltvmzAU_itHftrUNCFXEjRVIkDXSd0SJawPG3tw4IRYAzuyTS8L-e-zoaGb-mSf8918rHMiqciQeGRfiKf0QKWG-03CAVS1yyU9HuDhZ0IeVvdxvFl9g3VB9V7IMiG_LAnA_xf1c-RafdrJwc2H7wol-MdjwVKqmeDqY6dZGs3FKJTs0RKtsiOEhhAIvmc5bLWQ2DqG-MhShCvYYM6Uli_Qct6MA6O7EyX6ShkC5Rpa-44QWYIPm2gbQ1Awk9la00ofYAAStWSozO0ujtcXX-RZwv_7krvXHOiCuoTbdxB84fZMX6eIuGbahlzBFqWdSL0L8uH6-qberAPzknW121a7GpYWWDaA-VoFaTN7DeFbP8QCc6oNKJFmgyfJNNYQWELQEOxU7fApLQpVQ2SxqMHWK9MewOcoruGW9EguWUY8LSvskRJlSW1JTlaQEH3AEhPimWtG5e-EJPxsNEfKfwhRXmRSVPmBeHtaKFNVx8y8LWTU_GHZdaUZGmUgKq6JN5w0HsQ7kWdTzdy-M5q7zng8d6buyHF75IV44_7UnY7GM2eymI6Gk9nw3CN_mtRh35k748lw6hrCYuG4ox7BjJkN-trueLPq57_Rs-0T?type=png)](https://mermaid.live/edit#pako:eNplUltvmzAU_itHftrUNCFXEjRVIkDXSd0SJawPG3tw4IRYAzuyTS8L-e-zoaGb-mSf8918rHMiqciQeGRfiKf0QKWG-03CAVS1yyU9HuDhZ0IeVvdxvFl9g3VB9V7IMiG_LAnA_xf1c-RafdrJwc2H7wol-MdjwVKqmeDqY6dZGs3FKJTs0RKtsiOEhhAIvmc5bLWQ2DqG-MhShCvYYM6Uli_Qct6MA6O7EyX6ShkC5Rpa-44QWYIPm2gbQ1Awk9la00ofYAAStWSozO0ujtcXX-RZwv_7krvXHOiCuoTbdxB84fZMX6eIuGbahlzBFqWdSL0L8uH6-qberAPzknW121a7GpYWWDaA-VoFaTN7DeFbP8QCc6oNKJFmgyfJNNYQWELQEOxU7fApLQpVQ2SxqMHWK9MewOcoruGW9EguWUY8LSvskRJlSW1JTlaQEH3AEhPimWtG5e-EJPxsNEfKfwhRXmRSVPmBeHtaKFNVx8y8LWTU_GHZdaUZGmUgKq6JN5w0HsQ7kWdTzdy-M5q7zng8d6buyHF75IV44_7UnY7GM2eymI6Gk9nw3CN_mtRh35k748lw6hrCYuG4ox7BjJkN-trueLPq57_Rs-0T)
