@@ -15,10 +15,8 @@
 
 ## 🧪 Testing Strategy
 
-- [Testing Alignment Notes](Design-Documents#testing)
 
 ---
 
 ## 📌 Sprint Documentation
 
-- [Sprint 1 Artifacts](Design-Documents#sprint-1)
