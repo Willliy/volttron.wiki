@@ -4,7 +4,7 @@ The VOLTTRON Home Assistant (HA) Driver currently supports write-access only for
 
 **In scope:** Write support for `switch` and `cover`, example registry files, updated tests, and updated documentation.
 
-**Out of scope:** Other HA domains, live hardware testing (stretch goal), changes to core VOLTTRON architecture.
+**Out of scope:** Other HA domains, live hardware testing (stretch goal), changes to core VOLTTRON architecture. 
 
 ---
 
