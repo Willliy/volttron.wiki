@@ -1,3 +1,5 @@
+# Extending Write‐Access Functionality in the VOLTTRON Home Assistant Driver
+
 ## Context and Scope
 
 The VOLTTRON Home Assistant (HA) Driver currently supports write-access only for **lights** and **thermostats/climate**. All other HA-compatible devices are read-only. This document covers extending write-access to the **switch** and **cover** domains, which are among the most common HA-compatible device types.
