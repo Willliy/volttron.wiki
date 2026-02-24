@@ -2,7 +2,7 @@
 
 ## 📐 Architecture
 
-- [Component Diagrams](Architecture-Diagrams)
+- [Architecture Diagrams](Architecture-Diagrams)
 
 ---
 
