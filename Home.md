@@ -8,7 +8,7 @@
 
 ## 📘 Design Documents
 
-- [Write-Access Extension Design](Extending-Write‐Access-Functionality-in-the-VOLTTRON-Home-Assistant-Driver)
+- [Write-Access Extension Design](Write‐Access Extension Design)
 
 ---
 
