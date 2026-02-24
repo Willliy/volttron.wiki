@@ -8,7 +8,7 @@
 
 ## 📘 Design Documents
 
-- [Write-Access Extension Design](Write‐Access Extension Design)
+- [Write-Access Extension Design](Write‐Access-Extension-Design)
 
 ---
 
