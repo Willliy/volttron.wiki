@@ -14,6 +14,7 @@
 
 ## 🧪 Testing Strategy
 
+- [Testing Strategy](Testing-Strategy)
 
 ---
 
