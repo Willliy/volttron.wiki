@@ -103,11 +103,3 @@ This satisfies course guidance: **mocked calls still count as integration** when
 | Unit only | `pytest tests/test_home_assistant_unit.py --noconftest -v` |
 | Mock integration only | `pytest tests/test_home_assistant_integration_mock.py --noconftest -v` |
 | Both (local) | `pytest tests/test_home_assistant_unit.py tests/test_home_assistant_integration_mock.py --noconftest -v` |
-
----
-
-## Wiki usage
-
-Copy this page into the GitHub Wiki under **Testing Strategy**, or link to this file in the repository at:
-
-`services/core/PlatformDriverAgent/docs/Testing-Strategy-Home-Assistant.md`
