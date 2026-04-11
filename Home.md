@@ -16,7 +16,4 @@
 
 - [Testing Strategy](Testing-Strategy)
 
----
-
-## 📌 Sprint Documentation
 
